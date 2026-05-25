@@ -75,6 +75,4 @@ Overall, this project provides practical experience in **NLP, deep learning, mod
 
 ---
 
-## 👨‍💻 Author
 
-Muhammad Ahsan
